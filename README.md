@@ -1,4 +1,4 @@
-# AdwaitaLINESeed (仮)
+# AdwaitaLINESeed
 
 GNOMEの等幅フォント「Adwaita Mono」のNerd Fontパッチ版と、LINEのコーポレートフォント「LINE Seed JP」を合成した、視認性に優れたプログラミング・ターミナル向け日本語等幅フォントです。
 
